@@ -464,7 +464,7 @@ pub struct CrearMateria<'info> {
     #[account(
         init,
         payer = owner,
-        space = 8 + 8000,
+        space = 8 + 5000,
         seeds = [b"materia", owner.key().as_ref()],
         bump
     )]
